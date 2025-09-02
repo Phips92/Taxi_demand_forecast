@@ -3,7 +3,7 @@
 This repository presents a complete data science pipeline for forecasting hourly taxi demand across spatial clusters in a metropolitan area. The project supports urban logistics and mobility planning by identifying demand hotspots and enabling proactive vehicle deployment.
 
 ## Project Structure
-
+```
 Taxi_Demand_Forecasting/
 │
 ├── data/
@@ -46,7 +46,7 @@ Taxi_Demand_Forecasting/
 ├── README.md                <- Project overview & usage instructions
 ├── requirements.txt         <- If pip-based install is needed
 ├── CASE_STUDY.pdf           <- Final written report
-
+```
 
 ## Objective
 
