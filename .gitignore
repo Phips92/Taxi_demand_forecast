@@ -1,0 +1,9 @@
+# Ignore LibreOffice/OpenOffice documents
+*.odt
+
+*.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+

@@ -1,0 +1,6 @@
+{
+    "model": "random_forest_model",
+    "MAE": 3.08,
+    "RMSE": 4.99,
+    "R2": 0.89
+}
